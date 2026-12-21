@@ -2,8 +2,8 @@
 /**
  * Plugin Name: GF Field ID Viewer + cURL Generator
  * Plugin URI:  https://github.com/jcjason12108-alt/GF-Field-ID-Viewer-cURL-Generator-WordPress-Plugin
- * Description: View Gravity Forms field IDs (including sub-IDs) and generate ready-to-run cURL examples (URL-encoded + multipart).
- * Version:     1.2.9
+ * Description: View Gravity Forms field IDs, generate cURL examples, and show WordPress content IDs.
+ * Version:     1.3.0
  * Requires at least: 6.0
  * Tested up to: 7.0
  * Requires PHP: 7.4
@@ -16,6 +16,8 @@
 if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
+
+require_once __DIR__ . '/includes/content-id-display.php';
 
 require_once __DIR__ . '/plugin-update-checker/plugin-update-checker.php';
 

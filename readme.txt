@@ -4,15 +4,17 @@ Tags: gravity forms, field ids, curl, rest api
 Requires at least: 6.0
 Tested up to: 7.0
 Requires PHP: 7.4
-Stable tag: 1.2.9
+Stable tag: 1.3.0
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
-View Gravity Forms field IDs, including sub-IDs, and generate ready-to-run cURL examples for Gravity Forms REST submissions.
+View Gravity Forms field IDs, generate cURL examples, and display WordPress post and page IDs.
 
 == Description ==
 
 GF Field ID Viewer + cURL Generator adds an admin screen for viewing Gravity Forms field IDs and generating URL-encoded, JSON, and multipart cURL examples for form submissions.
+
+It also shows IDs in the WordPress post, page, media, comment, category, tag, and user lists, and in the front-end toolbar for editors. The ID display takes over after Show Pages ID is deactivated.
 
 == Installation ==
 
@@ -21,6 +23,11 @@ GF Field ID Viewer + cURL Generator adds an admin screen for viewing Gravity For
 3. Open Tools > GF Field ID Viewer, or Forms > Field ID Viewer when Gravity Forms is active.
 
 == Changelog ==
+
+= 1.3.0 =
+* Added post, page, media, comment, term, and user ID display to replace Show Pages ID.
+* Added current post/page ID to the editor toolbar and preserved ID body classes.
+* Avoided duplicate ID output while Show Pages ID is still active.
 
 = 1.2.9 =
 * Updated the bundled Plugin Update Checker library from 5.6 to 5.7.
