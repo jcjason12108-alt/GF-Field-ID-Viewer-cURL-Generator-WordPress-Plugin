@@ -17,6 +17,7 @@ Adds an admin tool for **Gravity Forms** to:
   - Shows the current post or page ID in the front-end toolbar for editors and administrators.
   - Preserves ID body classes used by the former Show Pages ID plugin.
   - Waits until Show Pages ID is deactivated before enabling these hooks, preventing duplicate IDs during migration.
+
 - **Field ID Viewer**
   - Lists every field, type, label, and sub-ID for the selected Gravity Form.  
   - Shows the exact `input_{id}` POST keys used in API submissions.  
@@ -33,12 +34,17 @@ Adds an admin tool for **Gravity Forms** to:
 
 ---
 
+## Replacing Show Pages ID
+
+Update this plugin to 1.3.0 or later, then deactivate **YYDevelopment - Show Pages ID**. Confirm that IDs appear in the Posts and Pages admin lists and on the front-end toolbar for an editor or administrator. The combined plugin also supplies the former plugin's media, comment, term, and user ID columns. After checking those views, delete the inactive Show Pages ID plugin from WordPress. It has no data to migrate. This repository is the update source for the combined functionality.
+
+---
+
 ## Installation
 1. Ensure **Gravity Forms** is installed and active.  
-2. Download the release ZIP from GitHub Releases.  
-3. In WordPress: **Plugins → Add New → Upload Plugin** and select the ZIP.  
-4. Activate the plugin.  
-5. Go to **Tools → GF Field ID Viewer** (or inside the GF menu) to start.  
+2. For an existing installation, update through **Dashboard → Updates**. For a new installation, copy this repository into `wp-content/plugins/gf-field-id-viewer/` (keep that directory name).
+3. Activate the plugin in WordPress.
+4. Go to **Tools → GF Field ID Viewer** (or inside the GF menu) to start.
 
 ---
 

@@ -16,6 +16,8 @@ GF Field ID Viewer + cURL Generator adds an admin screen for viewing Gravity For
 
 It also shows IDs in the WordPress post, page, media, comment, category, tag, and user lists, and in the front-end toolbar for editors. The ID display takes over after Show Pages ID is deactivated.
 
+To retire YYDevelopment - Show Pages ID, update this plugin to 1.3.0 or later, deactivate Show Pages ID, and confirm that IDs still appear in the Posts and Pages lists and front-end toolbar. Then delete the inactive old plugin from WordPress. No settings or stored data need migration.
+
 == Installation ==
 
 1. Upload the `gf-field-id-viewer` folder to `/wp-content/plugins/`.
